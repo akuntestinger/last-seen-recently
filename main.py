@@ -13,6 +13,8 @@ ENTRY_TEXT = """\"LAST SEEN, RECENTLY\", show no. 669, written for my person. 1 
 Next? A: Send the eulogy to the man who asked for silence. B: Keep it, and finish the account's last promise yourself. (not chosen yet)
 The Viewer: One candle, unscented, and a note that she hates the singing. 74 points."""
 
+assert len(ENTRY_TEXT) == 928
+
 
 def main():
     output_path = sys.argv[1] if len(sys.argv) > 1 else "/output/entry.txt"
