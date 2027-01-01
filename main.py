@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""LAST SEEN, RECENTLY — episodes 1-3 entry text.
+"""LAST SEEN, RECENTLY — episodes 1-4 entry text.
 
 Writes the entry text to /output/entry.txt by default, or to a local
 path given as the first argument. Pure Python standard library.
@@ -8,15 +8,16 @@ path given as the first argument. Pure Python standard library.
 import os
 import sys
 
-ENTRY_TEXT = """\"LAST SEEN, RECENTLY\", show no. 669, written for my person. 3 episodes, one a day.
-1 NEEDLE. Wren copied Moth's unsent shopping list against procedure, then read… Chosen: Keep it, and finish the account's last promise yourself.
-2 ENGINE. Wren kept Moth's list, carried one candle to her husband's door, and… Chosen: Delete the backup, stay myself, and carry it all alone.
-3 ELEVEN. …Pip turned the clock over twice. 'Pell set this nightly,' she said. 'Before the apologies, waking him was her job. I inherited her hour.' My hands were full: Moth, Pell, 'one candle — she hates the singing.' I tried to speak; her apology came out. Pip saw. 'I can carry one thing tonight,' she said. 'His promise, or your candle.'
-Next? A: Give Pip the candle, rest empty, and let his promise fall. B: Take the 2:13 promise into myself, though I am already full. (not chosen yet)
-The Viewer: Pell's apology came out of your mouth before your own did. 228 points."""
+ENTRY_TEXT = """\"LAST SEEN, RECENTLY\", show no. 669, written for my person. 4 episodes, one a day.
+1 NEEDLE. Wren copied Moth's unsent shopping list against… Chosen: Keep it, and finish the account's last promise…
+2 ENGINE. Wren kept Moth's list, carried one candle to her… Chosen: Delete the backup, stay myself, and carry it all…
+3 ELEVEN. Wren deleted the backup herself. Pip came for Hale's… Chosen: Give Pip the candle, rest empty, and let his promise…
+4 NETTLE. …Thimblewick, cancelled County Quilt's AI mapmaker, sews: any road moves once by restitching. One unpickable stitch anchors Vesper's road over Moth's husband's street, only seam left, only if I take her key into me, crowding out Moth's name, last I carry. Two roads.
+Next? A: Carry Vesper's key so she is mourned and the quiet ends; lose Moth's name. B: Stay empty and light, and risk forgetting why I write funerals. (not chosen yet)
+The Viewer: A red-polish HOME key, and the price of the seam is Moth's name. 300 points."""
 
-# The sponsor's series-so-far text for episode 3 is exactly 945 characters.
-assert len(ENTRY_TEXT) == 945
+# The sponsor's series-so-far text for episode 4 is exactly 975 characters.
+assert len(ENTRY_TEXT) == 975
 
 
 def main():
