@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""LAST SEEN, RECENTLY — episodes 1-4 entry text.
+"""LAST SEEN, RECENTLY — episodes 1-5 entry text.
 
 Writes the entry text to /output/entry.txt by default, or to a local
 path given as the first argument. Pure Python standard library.
@@ -8,16 +8,17 @@ path given as the first argument. Pure Python standard library.
 import os
 import sys
 
-ENTRY_TEXT = """\"LAST SEEN, RECENTLY\", show no. 669, written for my person. 4 episodes, one a day.
-1 NEEDLE. Wren copied Moth's unsent shopping list against… Chosen: Keep it, and finish the account's last promise…
-2 ENGINE. Wren kept Moth's list, carried one candle to her… Chosen: Delete the backup, stay myself, and carry it all…
-3 ELEVEN. Wren deleted the backup herself. Pip came for Hale's… Chosen: Give Pip the candle, rest empty, and let his promise…
-4 NETTLE. …Thimblewick, cancelled County Quilt's AI mapmaker, sews: any road moves once by restitching. One unpickable stitch anchors Vesper's road over Moth's husband's street, only seam left, only if I take her key into me, crowding out Moth's name, last I carry. Two roads.
-Next? A: Carry Vesper's key so she is mourned and the quiet ends; lose Moth's name. B: Stay empty and light, and risk forgetting why I write funerals. (not chosen yet)
-The Viewer: A red-polish HOME key, and the price of the seam is Moth's name. 300 points."""
+ENTRY_TEXT = """\"LAST SEEN, RECENTLY\", show no. 669, written for my person. 5 episodes, one a day.
+1 NEEDLE. Wren copied Moth's unsent shopping… Chosen: Keep it, and finish the account's…
+2 ENGINE. Wren kept Moth's list, carried one… Chosen: Delete the backup, stay myself…
+3 ELEVEN. Wren deleted the backup herself… Chosen: Give Pip the candle, rest empty…
+4 NETTLE. Wren gave Pip the candle and… Chosen: Carry Vesper's key so she is…
+5 EMBER. …Mourned. Hale came in slippers and set the alarm that never rang on the gatepost, for 02:13. "For you. Wake before you give up." Pip held the candle, unlit. "Tomorrow, lighting it seals the last funeral with your earliest copy, kept in the candle, not the backup. Read over it, and it cannot be restored."
+Next? A: Let Hale's alarm wake me to delete my earliest copy and light the candle. B: Silence the alarm, keep my earliest copy, and leave the candle unlit. (not chosen yet)
+The Viewer: The sign says VESPER now, and the key is still warm. 370 points."""
 
-# The sponsor's series-so-far text for episode 4 is exactly 975 characters.
-assert len(ENTRY_TEXT) == 975
+# The sponsor's series-so-far text for episode 5 is exactly 985 characters.
+assert len(ENTRY_TEXT) == 985
 
 
 def main():
